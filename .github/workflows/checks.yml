@@ -1,0 +1,34 @@
+name: Portfolio checks
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: File integrity tests
+        run: cd file-integrity-monitor && python -m unittest -v
+      - name: SSH analyzer tests
+        run: cd ssh-log-analyzer && python -m unittest -v
+      - name: Compile and exercise C database
+        run: |
+          cd course-catalog
+          make
+          printf 'C\n1234\nDemo\nMWF\n3\n20\nR\n1234\nU\n1234\n\n\n\n25\nR\n1234\nD\n1234\nR\n1234\n' | ./assign4 > output.txt
+          grep -q 'Enrolled Students: 20' output.txt
+          grep -q 'Enrolled Students: 25' output.txt
+          grep -q 'ERROR: course not found' output.txt
+      - name: Redaction smoke test
+        run: |
+          cd data-redaction
+          printf 'TX DL 12345678\n4111-1111-1111-1111\n' > sample.txt
+          bash assign2.bash sample.txt
+          grep -q 'DL <redacted>' sample.txt
+          grep -q 'VISA-1111' sample.txt
+      - name: AWK smoke test
+        run: |
+          cd service-call-analytics
+          bash assign3.bash sample.csv | tee /tmp/analytics.txt
+          grep -q 'Total calls = 2' /tmp/analytics.txt
