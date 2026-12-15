@@ -1,30 +1,25 @@
-# Jonah Kincade | Computer Science Portfolio
+# Jonah Kincade
 
-Computer science student at the University of Texas at San Antonio interested in software development and cybersecurity.
+Computer Science student at UTSA interested in cybersecurity, systems programming and software development.
 
 ## Projects
 
-| Project | Technologies | Description |
-| --- | --- | --- |
-| [Course Catalog Database](course-catalog/) | C, GCC, Make | Binary record storage with create, read, update and delete operations. |
-| [Automated Data Redaction Tool](data-redaction/) | Bash, GNU sed, regex | Pattern-based masking of selected identifiers in text files. |
+### Cybersecurity
+- [File Integrity Monitor](file-integrity-monitor/) — Python tool that compares SHA-256 file hashes to detect changes.
+- [SSH Log Analyzer](ssh-log-analyzer/) — Counts failed SSH logins and flags repeated attempts from the same IP.
+- [Security Dashboard](security-dashboard/) — A browser-based demo for reviewing simulated security alerts.
 
-## Technical skills
-C, Bash, Linux, regular expressions, file I/O, Git and GitHub.
+### Coursework
+- [Data Redaction](data-redaction/) — Bash and sed scripts for masking selected sensitive information.
+- [Course Catalog](course-catalog/) — C program that stores and manages course records in a binary file.
+- [Service Call Analytics](service-call-analytics/) — AWK script that summarizes service call records.
 
-## Project context
-Educational projects developed with AI assistance and curated for this portfolio. See each project for usage, verification and limitations.
+## Tools and languages
 
-## Defensive cybersecurity demos (AI-assisted, runtime verification pending)
+C, Python, Bash, AWK, sed, Linux, Git, HTML, CSS and JavaScript.
 
-- [File Integrity Monitor](file-integrity-monitor/) — SHA-256 file change detection.
-- [SSH Log Analyzer](ssh-log-analyzer/) — failed login counts and configurable alerts.
-- [Security Operations Dashboard](security-dashboard/) — interactive severity filtering with synthetic incidents.
+## About this repository
 
-## Additional coursework
+A collection of coursework and AI-assisted practice projects. The security demos use sample data, not live systems. See project documentation for setup and limitations; runtime verification of the newer demos is pending.
 
-- [Service Call Analytics](service-call-analytics/) — AWK aggregation of event records.
-
-## Portfolio website
-
-[Website source](index.html). GitHub Pages must be enabled in repository settings to publish the website.
+[Portfolio website source](index.html)
