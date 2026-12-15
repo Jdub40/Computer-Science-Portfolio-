@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+courses.dat
+course-catalog/assign4
+course-catalog/output.txt
+baseline.json
+.DS_Store
