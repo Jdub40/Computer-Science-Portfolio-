@@ -20,3 +20,11 @@ Educational projects developed with AI assistance and curated for this portfolio
 - [File Integrity Monitor](file-integrity-monitor/) — SHA-256 file change detection.
 - [SSH Log Analyzer](ssh-log-analyzer/) — failed login counts and configurable alerts.
 - [Security Operations Dashboard](security-dashboard/) — interactive severity filtering with synthetic incidents.
+
+## Additional coursework
+
+- [Service Call Analytics](service-call-analytics/) — AWK aggregation of event records.
+
+## Portfolio website
+
+[Website source](index.html). GitHub Pages must be enabled in repository settings to publish the website.
